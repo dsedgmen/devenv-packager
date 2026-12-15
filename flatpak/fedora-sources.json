@@ -8,9 +8,9 @@
       "distgit": "vim",
       "files": [
         {
-          "filename": "vim-9.2-1302.tar.bz2",
-          "sha256": "53a30c98cede802b420f4021e44d30170f30d5318dd2e79fa1f497b557f6732e",
-          "sha512": "a833e4213157e0c0b38eb75dc81fd74940a14af99978cbf517bc2068ef4e3030bcf6b8dc281d9384f175102b459434d30422aefae2ffd64542cb1bbdaf1fe447"
+          "filename": "vim-9.2-1514.tar.bz2",
+          "sha256": "de959d892c3c81e640353beb775302108392cd18a0addc18f3d7494850d22335",
+          "sha512": "926da6090e1d31d6f12285fcfd865989e9c344ea9f18f237d7cf6dc8739580b34b317d9ec1e3f849297182e9d21eeee52a7b5f732c0ab8d5395ad814b83a7a79"
         }
       ]
     },
@@ -18,14 +18,14 @@
       "distgit": "neovim",
       "files": [
         {
-          "filename": "neovim-0.12.6.tar.gz",
-          "sha256": "8629fdc5eb951daf89a76f68cad12f2f1e03fab0d539150ba3fe6d177d254b7f",
-          "sha512": "7baf1a6c5e46845b415f522ad17129a3af33c698356f1f7f276481a7f55e3fc994ba1399aac85e1cd1b8436cc59f733ff1fddc12cdb027c295be1abd2dd20448"
+          "filename": "neovim-0.13.0.tar.gz",
+          "sha256": "1f2ca24d1286b611400d6db83edf46d98d67c0a52fa67d17929d5af3436e55e3",
+          "sha512": "a940ddd2ea3fe10904464351b9aea935488094a046dc9f434eb97d711443803571ddbaa46274ab2e4a84b6bc3d83bf49e4c92add5d1807d2ed7af9cc77f6ffe3"
         },
         {
-          "filename": "neovim-0.12.6-vendor.tar.gz",
-          "sha256": "233fd89d1bdf1ef312259029896a645ef302f13010202ce727cdf240123b28c0",
-          "sha512": "65ea5c83822af486312945ff41f57363739e479d9abd14de57ab05e226b73f29728215985dece7cee6f07b79f8cb16cce8745409909b533fa1244e45e5880ec5"
+          "filename": "neovim-0.13.0-vendor.tar.gz",
+          "sha256": "c9610ad89db22616a74872e5cf6f838b75f0962640332b3f21e5a6d5e4a9a239",
+          "sha512": "1911652ae2d9cc862c5cbbec3e4f11d90f4f2d75851ec4bdbcc5b0f385bcf04d2f9353ba29d3b815312da78144d1d369c79c87862cde7ebe886dde95fed3394e"
         }
       ]
     },
